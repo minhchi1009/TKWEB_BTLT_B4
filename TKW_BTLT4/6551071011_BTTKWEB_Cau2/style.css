@@ -1,0 +1,31 @@
+body{
+    background-color: #f0f8ff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+.box{
+    background-color: #f0f8ff;
+    border:2px solid black;
+    text-align: center;
+    width:600px;
+    height:400px;
+    margin:auto;
+
+}
+.h1{
+color:green;
+font-size:50px;
+font-weight: bold;
+}
+.red{
+    color:red;
+}
+.h3{
+    text-align: left;
+    margin-left:40px;
+}
+.pre{
+    font-size: 20px;
+    text-align: left;
+}

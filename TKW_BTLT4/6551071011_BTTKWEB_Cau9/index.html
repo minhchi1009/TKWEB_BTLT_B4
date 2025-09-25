@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Đăng ký du lịch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form class="form-container">
+        <h2>Đăng ký du lịch</h2>
+
+        <label>Họ và tên
+            <input type="text" name="hoten" >
+        </label>
+
+        <label>Địa chỉ
+            <input type="text" name="diachi" >
+        </label>
+
+        <label>Điện thoại
+            <input type="text" name="dienthoai" >
+        </label>
+
+        <label>
+            <input type="checkbox" checked> Khách Việt Nam
+        </label>
+
+        <label>Chọn tour
+            <select>
+                <optgroup label="Miền Bắc">
+                    <option>Hà Nội - Hạ Long - Sapa</option>
+                    <option>Điện Biên - Ninh Bình - Lạng Sơn</option>
+                </optgroup>
+                <optgroup label="Miền Trung">
+                    <option>Đà Nẵng - Hội An - Huế</option>
+                    <option>Phú Yên - Quy Nhơn</option>
+                </optgroup>
+
+                <optgroup label="Miền Nam">
+                    <option selected>Tây Ninh - Long An - Bạc Liêu</option>
+                    <option>Sài Gòn - Cần Thơ - Cà Mau</option>
+                </optgroup>
+            </select>
+        </label>
+
+        <label>Phương tiện</label>
+        <div class="radio-group">
+            <label><input type="radio" name="pt" checked> Máy bay</label>
+            <label><input type="radio" name="pt"> Xe ô tô</label>
+        </div>
+
+        <fieldset class="soluong">
+            <legend>Số lượng đoàn khách</legend>
+            Người lớn <input type="number" min="0">
+            Trẻ em <input type="number"  min="0">
+        </fieldset>
+
+        <label>Ghi chú thêm
+            <textarea rows="4" placeholder="Nhập ghi chú ở đây..."></textarea>
+        </label>
+
+        <button type="submit">Đồng ý</button>
+
+        <p class="success">Bạn đã đăng ký thành công!!!</p>
+    </form>
+</body>
+</html>

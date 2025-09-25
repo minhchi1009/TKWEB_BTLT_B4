@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Phiếu đăng ký tham gia chương trình khuyến mãi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="form-container">
+        <h2 class="form-title">Phiếu đăng ký tham gia chương trình khuyến mãi</h2>
+        <form>
+            <table class="form-table">
+                <tr>
+                    <td>Họ và tên</td>
+                    <td><input type="text" value="Minh Béo"></td>
+                </tr>
+                <tr>
+                    <td>Địa chỉ</td>
+                    <td><input type="text" value="2Bia Hùng Vương, Q10"></td>
+                </tr>
+                <tr>
+                    <td>Điện thoại</td>
+                    <td><input type="text" value="0909097506"></td>
+                </tr>
+                <tr>
+                    <td>Phái</td>
+                    <td>
+                        <input type="radio" name="gender" > nam
+                        <input type="radio" name="gender"> Nữ
+                        <input type="radio" name="gender" checked> gay
+                    </td>
+                </tr>
+                <tr>
+                    <td>Nghề nghiệp</td>
+                    <td>
+                        <select>
+                            <option>Giáo viên</option>
+                            <option>Bác sĩ</option>
+                            <option>Kỹ sư</option>
+                            <option>Khác</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Chọn sản phẩm tham gia</td>
+                    <td>
+                        <select multiple size="4">
+                            <option>Kem đánh răng</option>
+                            <option>Bột giặt</option>
+                            <option selected>Dầu gội đầu</option>
+                            <option>Sữa tắm</option>
+                            <option>Dầu thơm Minh Béo</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Số người dự đoán tham gia</td>
+                    <td><input type="text" value="250000"></td>
+                </tr>
+                <tr>
+                    <td colspan="2" style="text-align:center;">
+                        <button type="submit">Đồng ý</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2" class="success-msg">Bạn đã đăng ký thành công!!!</td>
+                </tr>
+            </table>
+        </form>
+    </div>
+</body>
+</html>

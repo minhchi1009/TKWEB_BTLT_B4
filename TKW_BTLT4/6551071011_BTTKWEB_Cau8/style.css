@@ -1,0 +1,54 @@
+body {
+    background: #f9f9f9;
+    font-family: Arial, sans-serif;
+}
+.form-container {
+    border: 2px solid #888;
+    width: 700px;
+    margin: 30px auto;
+    background: #ffffff;
+    padding: 20px;
+}
+.form-title {
+    color: #206c1b;
+    text-align: center;
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+.form-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #d8f8d8;
+}
+.form-table td {
+    border: 1px solid #888;
+    padding: 8px;
+    font-size: 16px;
+}
+.form-table input[type="text"], 
+.form-table select {
+    width: 98%;
+    font-size: 16px;
+    padding: 4px;
+    box-sizing: border-box;
+}
+.form-table select[multiple] {
+    height: 80px;
+}
+.form-table button {
+    padding: 6px 24px;
+    font-size: 16px;
+    background: #ccc;
+    border: 1px solid #888;
+    cursor: pointer;
+}
+
+.success-msg {
+    color: #e60000;
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+    border: none;
+    background: none;
+}

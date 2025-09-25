@@ -1,0 +1,17 @@
+.title {
+    color: red;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+.section {
+    color: red;
+    font-weight: bold;
+}
+.item {
+    color: blue;
+}
+.contact {
+    color: blue;
+    font-weight: bold;
+}

@@ -1,0 +1,132 @@
+body {
+    font-family: Tahoma, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #fff;
+}
+header {
+    text-align: center;
+    padding: 10px;
+}
+.logo {
+    color: orangered;
+    font-size: 28px;
+    font-weight: bold;
+}
+.slogan {
+    font-style: italic;
+    color: #cc0000;
+}
+.menu-ngang ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background: orange;
+    display: flex;
+    justify-content: center;
+}
+.menu-ngang li {
+    margin: 0 10px;
+}
+.menu-ngang a {
+    display: block;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    color: white;
+}
+.menu-ngang a:hover {
+    background: #cc6600;
+    border-radius: 4px;
+}
+.container {
+    display: flex;
+    margin: 10px;
+}
+.menu-doc {
+    width: 200px;
+}
+.menu-doc h3 {
+    background: rgb(238, 150, 43);
+    color: white;
+    text-align: center;
+    padding: 5px;
+}
+.menu-doc ul {
+    list-style: none;
+    padding: 0;
+}
+.menu-doc li {
+    background: #E5E5E5;
+    font-weight: bold;
+    font-size: 14px;
+    color: black;
+    margin-bottom: 5px;
+    padding: 5px;
+}
+.content {
+    flex: 1;
+    padding-left: 15px;
+}
+.product-detail {
+    display: flex;
+    margin-bottom: 20px;
+}
+.product-detail img {
+    margin-right: 20px;
+}
+.info h2 {
+    margin: 0;
+}
+.san-pham-moi {
+    display: flex;
+    gap: 20px;
+}
+.sp {
+    text-align: center;
+}
+.price {
+    color: red;
+    font-weight: bold;
+}
+footer {
+    text-align: center;
+    background: #ea914c;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+.product-selection {
+    padding: 10px;
+    border-top: 1px solid #ccc; 
+}
+
+.product-selection h3 {
+    background: #ea914c; 
+    color: white;
+    text-align: center;
+    padding: 5px;
+    margin: 0 0 10px 0;
+}
+
+.product-selection p {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.product-selection select,
+.product-selection button {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 5px;
+}
+
+.product-selection button {
+    background: #ff6600; /* Màu cam đậm */
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}

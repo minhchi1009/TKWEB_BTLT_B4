@@ -1,0 +1,29 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+.container {
+    width: 600px;
+    margin: 0 auto;
+    border: 2px solid black;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+h1 {
+    text-align: center;
+    color: #e72e2e; /* Màu đỏ sẫm */
+}
+
+h2 {
+    color: #1a1414;
+}
+
+p {
+    text-align: center;
+}
+
+ul, ol {
+    line-height: 1.5;
+}
